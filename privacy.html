@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tuckfill · Privacy policy</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-32.png" sizes="32x32" type="image/png">
+<meta name="description" content="Tuckfill keeps everything on your own device. It makes no network requests and collects nothing.">
+<style>
+  @font-face { font-family: Inter; src: url(assets/inter.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+  :root {
+    --ground: #ffffff; --line: #e2e5ee; --ink: #131a2e; --ink-2: #586079; --accent-ink: #27428f; --surface-2: #f4f5f9;
+    --sans: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --ground: #0f1219; --line: #283043; --ink: #e7eaf2; --ink-2: #9ea7bd; --accent-ink: #a9bdfa; --surface-2: #171b25; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ground); color: var(--ink); font: 16px/1.65 var(--sans); letter-spacing: -0.005em; -webkit-font-smoothing: antialiased; }
+  a { color: var(--accent-ink); text-underline-offset: 3px; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+  .back { font-size: 14px; }
+  h1 { font-size: 32px; line-height: 1.2; letter-spacing: -0.02em; margin: 24px 0 4px; }
+  .date { color: var(--ink-2); font-size: 14px; margin: 0 0 28px; }
+  .lead { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin: 0 0 8px; }
+  h2 { font-size: 19px; letter-spacing: -0.01em; margin: 32px 0 8px; }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  footer { border-top: 1px solid var(--line); margin-top: 40px; padding-top: 16px; color: var(--ink-2); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="index.html">← Tuckfill</a>
+  <h1>Privacy policy</h1>
+  <p class="date">Last updated: 1 December 2026</p>
+
+  <p class="lead"><b>In short:</b> Tuckfill keeps everything on your own device. It has no server, makes no network requests, and its developer never receives your entries, passwords, the sites you use, or anything about how you use it.</p>
+
+  <h2>What Tuckfill stores, and where</h2>
+  <p>Tuckfill is a browser extension that saves text you choose to save (for example email addresses, addresses, templates and sign-in details) and fills it into web form fields when you pick it.</p>
+  <ul>
+    <li><b>Your entries</b> (names, values, and the sites they belong to) are stored in the browser's extension storage on your device, encrypted with a key derived from your passphrase (PBKDF2, then AES-GCM).</li>
+    <li><b>Your passphrase</b> is never stored. If you set a PIN, Touch ID or Windows Hello, they only unlock the key on this device.</li>
+    <li><b>Two small lists are stored unencrypted</b> so Tuckfill can work while locked: the names of your entries (never their values; you can switch this off in Settings), and, per site, the name or label of form fields where you chose to hide the Tuckfill button.</li>
+    <li><b>Settings</b>, such as when Tuckfill locks, are stored on your device.</li>
+  </ul>
+
+  <h2>What Tuckfill sends</h2>
+  <p>Nothing. Tuckfill makes no network requests. There is no account, no sync, no analytics, no advertising and no crash reporting. Your data is not sold, shared or transferred to anyone.</p>
+
+  <h2>Access to websites</h2>
+  <ul>
+    <li>Tuckfill has no access to any website until you switch it on for that site. You can switch a site off again at any time.</li>
+    <li>On a site you switched on, Tuckfill reads the labels, names and types of form fields so it can place its button and match a set of values to the right fields. This stays on your device.</li>
+    <li>Tuckfill reads what you typed in a field only when you click “Use what's typed” to save it, and to undo a fill.</li>
+    <li>Tuckfill never submits a form for you.</li>
+  </ul>
+
+  <h2>Backups</h2>
+  <p>A backup is a file you save yourself. The <code>.tuckfill</code> backup is encrypted with your passphrase. The optional CSV export is plain text: keep it somewhere safe. Tuckfill does not upload either file anywhere.</p>
+
+  <h2>Deleting your data</h2>
+  <p>Delete single entries in Tuckfill, use <b>Reset Tuckfill</b> in Settings to erase everything, or remove the extension: the browser then deletes all of its stored data. There is no copy anywhere else to delete.</p>
+
+  <h2>Reporting a problem</h2>
+  <p>If you email a bug report, we receive what you choose to send: your email address and the details you paste (Tuckfill version, browser version and operating system; never entries or sites). We use it only to answer you and fix the problem. Please never send passwords or the contents of your entries.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version is published on this page with a new date. If Tuckfill ever gains a feature that sends data off your device, such as sync, it will be optional and described here before it ships.</p>
+
+  <h2>Contact</h2>
+  <p>Tuckfill Support: <a href="mailto:tuckfill.help@gmail.com">tuckfill.help@gmail.com</a></p>
+
+  <footer>Tuckfill · MIT license · <a href="index.html">Home</a> · <a href="https://github.com/rmaw22/tuckfill-docs/wiki">Wiki</a></footer>
+</main>
+</body>
+</html>
